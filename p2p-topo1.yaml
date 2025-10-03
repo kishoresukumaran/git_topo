@@ -1,0 +1,13 @@
+name: "p2p-topo1"
+topology:
+  nodes:
+    p2p-ceos1:
+      kind: "ceos"
+      image: "ceos:4.34.2F"
+    p2p-ceos2:
+      kind: "ceos"
+      image: "ceos:4.34.2F"
+  links:
+    - endpoints:
+        - "p2p-ceos1:eth1"
+        - "p2p-ceos2:eth1"
